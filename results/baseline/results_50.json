@@ -1,0 +1,309 @@
+{
+  "method": "baseline",
+  "num_tasks": 50,
+  "correct": 0,
+  "accuracy": 0.0,
+  "avg_time": 0.011700944900512695,
+  "task_results": [
+    {
+      "task_id": "f0afb749",
+      "correct": false,
+      "time": 0.024483680725097656,
+      "metadata": {}
+    },
+    {
+      "task_id": "94414823",
+      "correct": false,
+      "time": 0.004865169525146484,
+      "metadata": {}
+    },
+    {
+      "task_id": "dc2e9a9d",
+      "correct": false,
+      "time": 0.019331693649291992,
+      "metadata": {}
+    },
+    {
+      "task_id": "f83cb3f6",
+      "correct": false,
+      "time": 0.006402015686035156,
+      "metadata": {}
+    },
+    {
+      "task_id": "baf41dbf",
+      "correct": false,
+      "time": 0.0077991485595703125,
+      "metadata": {}
+    },
+    {
+      "task_id": "93b4f4b3",
+      "correct": false,
+      "time": 0.004562854766845703,
+      "metadata": {}
+    },
+    {
+      "task_id": "ff72ca3e",
+      "correct": false,
+      "time": 0.009192943572998047,
+      "metadata": {}
+    },
+    {
+      "task_id": "50f325b5",
+      "correct": false,
+      "time": 0.013526201248168945,
+      "metadata": {}
+    },
+    {
+      "task_id": "da515329",
+      "correct": false,
+      "time": 0.013693094253540039,
+      "metadata": {}
+    },
+    {
+      "task_id": "60a26a3e",
+      "correct": false,
+      "time": 0.00773310661315918,
+      "metadata": {}
+    },
+    {
+      "task_id": "14754a24",
+      "correct": false,
+      "time": 0.014117240905761719,
+      "metadata": {}
+    },
+    {
+      "task_id": "4ff4c9da",
+      "correct": false,
+      "time": 0.018474340438842773,
+      "metadata": {}
+    },
+    {
+      "task_id": "f9d67f8b",
+      "correct": false,
+      "time": 0.04427385330200195,
+      "metadata": {}
+    },
+    {
+      "task_id": "5ffb2104",
+      "correct": false,
+      "time": 0.004415035247802734,
+      "metadata": {}
+    },
+    {
+      "task_id": "2037f2c7",
+      "correct": false,
+      "time": 0.015254020690917969,
+      "metadata": {}
+    },
+    {
+      "task_id": "00dbd492",
+      "correct": false,
+      "time": 0.00884389877319336,
+      "metadata": {}
+    },
+    {
+      "task_id": "9c1e755f",
+      "correct": false,
+      "time": 0.006361246109008789,
+      "metadata": {}
+    },
+    {
+      "task_id": "6a11f6da",
+      "correct": false,
+      "time": 0.004982948303222656,
+      "metadata": {}
+    },
+    {
+      "task_id": "e760a62e",
+      "correct": false,
+      "time": 0.024217844009399414,
+      "metadata": {}
+    },
+    {
+      "task_id": "7bb29440",
+      "correct": false,
+      "time": 0.013409137725830078,
+      "metadata": {}
+    },
+    {
+      "task_id": "19bb5feb",
+      "correct": false,
+      "time": 0.007166862487792969,
+      "metadata": {}
+    },
+    {
+      "task_id": "6ad5bdfd",
+      "correct": false,
+      "time": 0.0040493011474609375,
+      "metadata": {}
+    },
+    {
+      "task_id": "891232d6",
+      "correct": false,
+      "time": 0.02571392059326172,
+      "metadata": {}
+    },
+    {
+      "task_id": "292dd178",
+      "correct": false,
+      "time": 0.005280733108520508,
+      "metadata": {}
+    },
+    {
+      "task_id": "67b4a34d",
+      "correct": false,
+      "time": 0.007277011871337891,
+      "metadata": {}
+    },
+    {
+      "task_id": "94be5b80",
+      "correct": false,
+      "time": 0.008397817611694336,
+      "metadata": {}
+    },
+    {
+      "task_id": "df8cc377",
+      "correct": false,
+      "time": 0.015479803085327148,
+      "metadata": {}
+    },
+    {
+      "task_id": "ce8d95cc",
+      "correct": false,
+      "time": 0.006018161773681641,
+      "metadata": {}
+    },
+    {
+      "task_id": "72a961c9",
+      "correct": false,
+      "time": 0.005290985107421875,
+      "metadata": {}
+    },
+    {
+      "task_id": "6f473927",
+      "correct": false,
+      "time": 0.00514984130859375,
+      "metadata": {}
+    },
+    {
+      "task_id": "18419cfa",
+      "correct": false,
+      "time": 0.016114234924316406,
+      "metadata": {}
+    },
+    {
+      "task_id": "45bbe264",
+      "correct": false,
+      "time": 0.008946895599365234,
+      "metadata": {}
+    },
+    {
+      "task_id": "7c8af763",
+      "correct": false,
+      "time": 0.005905866622924805,
+      "metadata": {}
+    },
+    {
+      "task_id": "f8be4b64",
+      "correct": false,
+      "time": 0.02025008201599121,
+      "metadata": {}
+    },
+    {
+      "task_id": "e7dd8335",
+      "correct": false,
+      "time": 0.004645824432373047,
+      "metadata": {}
+    },
+    {
+      "task_id": "103eff5b",
+      "correct": false,
+      "time": 0.00983881950378418,
+      "metadata": {}
+    },
+    {
+      "task_id": "a57f2f04",
+      "correct": false,
+      "time": 0.016080141067504883,
+      "metadata": {}
+    },
+    {
+      "task_id": "52fd389e",
+      "correct": false,
+      "time": 0.026510000228881836,
+      "metadata": {}
+    },
+    {
+      "task_id": "7d1f7ee8",
+      "correct": false,
+      "time": 0.02188277244567871,
+      "metadata": {}
+    },
+    {
+      "task_id": "95a58926",
+      "correct": false,
+      "time": 0.016139984130859375,
+      "metadata": {}
+    },
+    {
+      "task_id": "8dae5dfc",
+      "correct": false,
+      "time": 0.016135215759277344,
+      "metadata": {}
+    },
+    {
+      "task_id": "2753e76c",
+      "correct": false,
+      "time": 0.0072171688079833984,
+      "metadata": {}
+    },
+    {
+      "task_id": "c6e1b8da",
+      "correct": false,
+      "time": 0.016371965408325195,
+      "metadata": {}
+    },
+    {
+      "task_id": "516b51b7",
+      "correct": false,
+      "time": 0.007959127426147461,
+      "metadata": {}
+    },
+    {
+      "task_id": "351d6448",
+      "correct": false,
+      "time": 0.005788087844848633,
+      "metadata": {}
+    },
+    {
+      "task_id": "c48954c1",
+      "correct": false,
+      "time": 0.0035097599029541016,
+      "metadata": {}
+    },
+    {
+      "task_id": "dc2aa30b",
+      "correct": false,
+      "time": 0.0059452056884765625,
+      "metadata": {}
+    },
+    {
+      "task_id": "712bf12e",
+      "correct": false,
+      "time": 0.008140087127685547,
+      "metadata": {}
+    },
+    {
+      "task_id": "cb227835",
+      "correct": false,
+      "time": 0.007670879364013672,
+      "metadata": {}
+    },
+    {
+      "task_id": "cd3c21df",
+      "correct": false,
+      "time": 0.00423121452331543,
+      "metadata": {}
+    }
+  ]
+}

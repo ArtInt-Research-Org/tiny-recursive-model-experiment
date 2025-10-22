@@ -1,0 +1,11 @@
+{
+  "baseline_accuracy": 0.0,
+  "recursive_accuracy": 0.0,
+  "improvement": 0.0,
+  "baseline_time_ms": 10.423354506492615,
+  "recursive_time_ms": 201.3231325149536,
+  "slowdown": 19.314620105221522,
+  "num_tasks": 400,
+  "baseline_correct": 0,
+  "recursive_correct": 0
+}
