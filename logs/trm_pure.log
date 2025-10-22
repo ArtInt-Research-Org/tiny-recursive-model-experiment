@@ -3896,3 +3896,1174 @@ RECURSIVE Results:
 ============================================================
 2025-10-22 08:22:55,827 | __main__ | INFO | ✅ Evaluation complete!
 2025-10-22 08:22:55,827 | __main__ | INFO | ============================================================
+2025-10-22 09:23:12,493 | __main__ | INFO | ============================================================
+2025-10-22 09:23:12,493 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 09:23:12,493 | __main__ | INFO | ============================================================
+2025-10-22 09:23:12,493 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 09:23:12,495 | __main__ | INFO | Found 400 task files
+2025-10-22 09:23:12,530 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 09:23:12,530 | __main__ | INFO | Setting up models...
+2025-10-22 09:23:15,955 | __main__ | INFO | ✅ All models loaded
+2025-10-22 09:23:15,955 | __main__ | INFO | 
+============================================================
+2025-10-22 09:23:15,955 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 09:23:15,955 | __main__ | INFO | ============================================================
+2025-10-22 09:23:15,955 | __main__ | INFO | Evaluating recursive on 50 tasks...
+2025-10-22 09:23:15,956 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 09:23:15,957 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f0afb749: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,957 | __main__ | ERROR | Error on task f0afb749: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,958 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 09:23:15,960 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94414823: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,961 | __main__ | ERROR | Error on task 94414823: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,961 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 09:23:15,974 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2e9a9d: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,974 | __main__ | ERROR | Error on task dc2e9a9d: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,974 | src.models.trm_recursive | INFO | Encoding task f83cb3f6
+2025-10-22 09:23:15,979 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f83cb3f6: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,979 | __main__ | ERROR | Error on task f83cb3f6: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,979 | src.models.trm_recursive | INFO | Encoding task baf41dbf
+2025-10-22 09:23:15,983 | src.models.trm_recursive | ERROR | ❌ Failed to solve task baf41dbf: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,984 | __main__ | ERROR | Error on task baf41dbf: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,984 | src.models.trm_recursive | INFO | Encoding task 93b4f4b3
+2025-10-22 09:23:15,986 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 93b4f4b3: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,986 | __main__ | ERROR | Error on task 93b4f4b3: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,986 | src.models.trm_recursive | INFO | Encoding task ff72ca3e
+2025-10-22 09:23:15,991 | src.models.trm_recursive | ERROR | ❌ Failed to solve task ff72ca3e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,991 | __main__ | ERROR | Error on task ff72ca3e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:15,992 | src.models.trm_recursive | INFO | Encoding task 50f325b5
+2025-10-22 09:23:16,000 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 50f325b5: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,000 | __main__ | ERROR | Error on task 50f325b5: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,000 | src.models.trm_recursive | INFO | Encoding task da515329
+2025-10-22 09:23:16,010 | src.models.trm_recursive | ERROR | ❌ Failed to solve task da515329: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,010 | __main__ | ERROR | Error on task da515329: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,010 | src.models.trm_recursive | INFO | Encoding task 60a26a3e
+2025-10-22 09:23:16,015 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 60a26a3e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,015 | __main__ | ERROR | Error on task 60a26a3e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,015 | src.models.trm_recursive | INFO | Encoding task 14754a24
+2025-10-22 09:23:16,024 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 14754a24: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,024 | __main__ | ERROR | Error on task 14754a24: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,024 | src.models.trm_recursive | INFO | Encoding task 4ff4c9da
+2025-10-22 09:23:16,036 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 4ff4c9da: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,037 | __main__ | ERROR | Error on task 4ff4c9da: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,037 | src.models.trm_recursive | INFO | Encoding task f9d67f8b
+2025-10-22 09:23:16,068 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f9d67f8b: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,068 | __main__ | ERROR | Error on task f9d67f8b: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,069 | src.models.trm_recursive | INFO | Encoding task 5ffb2104
+2025-10-22 09:23:16,071 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 5ffb2104: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,071 | __main__ | ERROR | Error on task 5ffb2104: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,071 | src.models.trm_recursive | INFO | Encoding task 2037f2c7
+2025-10-22 09:23:16,080 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 2037f2c7: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,080 | __main__ | ERROR | Error on task 2037f2c7: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,080 | src.models.trm_recursive | INFO | Encoding task 00dbd492
+2025-10-22 09:23:16,086 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 00dbd492: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,087 | __main__ | ERROR | Error on task 00dbd492: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,087 | src.models.trm_recursive | INFO | Encoding task 9c1e755f
+2025-10-22 09:23:16,090 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 9c1e755f: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,090 | __main__ | ERROR | Error on task 9c1e755f: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,091 | src.models.trm_recursive | INFO | Encoding task 6a11f6da
+2025-10-22 09:23:16,093 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6a11f6da: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,093 | __main__ | ERROR | Error on task 6a11f6da: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,093 | src.models.trm_recursive | INFO | Encoding task e760a62e
+2025-10-22 09:23:16,110 | src.models.trm_recursive | ERROR | ❌ Failed to solve task e760a62e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,110 | __main__ | ERROR | Error on task e760a62e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,111 | src.models.trm_recursive | INFO | Encoding task 7bb29440
+2025-10-22 09:23:16,120 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7bb29440: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,120 | __main__ | ERROR | Error on task 7bb29440: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,120 | src.models.trm_recursive | INFO | Encoding task 19bb5feb
+2025-10-22 09:23:16,124 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 19bb5feb: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,124 | __main__ | ERROR | Error on task 19bb5feb: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,124 | src.models.trm_recursive | INFO | Encoding task 6ad5bdfd
+2025-10-22 09:23:16,126 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6ad5bdfd: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,126 | __main__ | ERROR | Error on task 6ad5bdfd: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,126 | src.models.trm_recursive | INFO | Encoding task 891232d6
+2025-10-22 09:23:16,143 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 891232d6: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,143 | __main__ | ERROR | Error on task 891232d6: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,144 | src.models.trm_recursive | INFO | Encoding task 292dd178
+2025-10-22 09:23:16,147 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 292dd178: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,147 | __main__ | ERROR | Error on task 292dd178: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,147 | src.models.trm_recursive | INFO | Encoding task 67b4a34d
+2025-10-22 09:23:16,151 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 67b4a34d: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,151 | __main__ | ERROR | Error on task 67b4a34d: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,151 | src.models.trm_recursive | INFO | Encoding task 94be5b80
+2025-10-22 09:23:16,156 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94be5b80: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,156 | __main__ | ERROR | Error on task 94be5b80: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,156 | src.models.trm_recursive | INFO | Encoding task df8cc377
+2025-10-22 09:23:16,166 | src.models.trm_recursive | ERROR | ❌ Failed to solve task df8cc377: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,166 | __main__ | ERROR | Error on task df8cc377: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,166 | src.models.trm_recursive | INFO | Encoding task ce8d95cc
+2025-10-22 09:23:16,169 | src.models.trm_recursive | ERROR | ❌ Failed to solve task ce8d95cc: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,169 | __main__ | ERROR | Error on task ce8d95cc: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,170 | src.models.trm_recursive | INFO | Encoding task 72a961c9
+2025-10-22 09:23:16,173 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 72a961c9: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,173 | __main__ | ERROR | Error on task 72a961c9: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,173 | src.models.trm_recursive | INFO | Encoding task 6f473927
+2025-10-22 09:23:16,174 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6f473927: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,174 | __main__ | ERROR | Error on task 6f473927: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,174 | src.models.trm_recursive | INFO | Encoding task 18419cfa
+2025-10-22 09:23:16,185 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 18419cfa: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,185 | __main__ | ERROR | Error on task 18419cfa: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,185 | src.models.trm_recursive | INFO | Encoding task 45bbe264
+2025-10-22 09:23:16,191 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 45bbe264: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,191 | __main__ | ERROR | Error on task 45bbe264: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,191 | src.models.trm_recursive | INFO | Encoding task 7c8af763
+2025-10-22 09:23:16,194 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7c8af763: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,194 | __main__ | ERROR | Error on task 7c8af763: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,194 | src.models.trm_recursive | INFO | Encoding task f8be4b64
+2025-10-22 09:23:16,206 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f8be4b64: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,206 | __main__ | ERROR | Error on task f8be4b64: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,207 | src.models.trm_recursive | INFO | Encoding task e7dd8335
+2025-10-22 09:23:16,209 | src.models.trm_recursive | ERROR | ❌ Failed to solve task e7dd8335: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,209 | __main__ | ERROR | Error on task e7dd8335: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,209 | src.models.trm_recursive | INFO | Encoding task 103eff5b
+2025-10-22 09:23:16,215 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 103eff5b: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,215 | __main__ | ERROR | Error on task 103eff5b: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,215 | src.models.trm_recursive | INFO | Encoding task a57f2f04
+2025-10-22 09:23:16,226 | src.models.trm_recursive | ERROR | ❌ Failed to solve task a57f2f04: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,227 | __main__ | ERROR | Error on task a57f2f04: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,227 | src.models.trm_recursive | INFO | Encoding task 52fd389e
+2025-10-22 09:23:16,245 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 52fd389e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,245 | __main__ | ERROR | Error on task 52fd389e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,245 | src.models.trm_recursive | INFO | Encoding task 7d1f7ee8
+2025-10-22 09:23:16,260 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7d1f7ee8: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,260 | __main__ | ERROR | Error on task 7d1f7ee8: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,260 | src.models.trm_recursive | INFO | Encoding task 95a58926
+2025-10-22 09:23:16,271 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 95a58926: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,271 | __main__ | ERROR | Error on task 95a58926: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,272 | src.models.trm_recursive | INFO | Encoding task 8dae5dfc
+2025-10-22 09:23:16,282 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 8dae5dfc: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,282 | __main__ | ERROR | Error on task 8dae5dfc: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,282 | src.models.trm_recursive | INFO | Encoding task 2753e76c
+2025-10-22 09:23:16,287 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 2753e76c: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,287 | __main__ | ERROR | Error on task 2753e76c: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,287 | src.models.trm_recursive | INFO | Encoding task c6e1b8da
+2025-10-22 09:23:16,297 | src.models.trm_recursive | ERROR | ❌ Failed to solve task c6e1b8da: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,297 | __main__ | ERROR | Error on task c6e1b8da: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,298 | src.models.trm_recursive | INFO | Encoding task 516b51b7
+2025-10-22 09:23:16,302 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 516b51b7: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,302 | __main__ | ERROR | Error on task 516b51b7: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,303 | src.models.trm_recursive | INFO | Encoding task 351d6448
+2025-10-22 09:23:16,306 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 351d6448: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,306 | __main__ | ERROR | Error on task 351d6448: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,306 | src.models.trm_recursive | INFO | Encoding task c48954c1
+2025-10-22 09:23:16,307 | src.models.trm_recursive | ERROR | ❌ Failed to solve task c48954c1: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,307 | __main__ | ERROR | Error on task c48954c1: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,307 | src.models.trm_recursive | INFO | Encoding task dc2aa30b
+2025-10-22 09:23:16,310 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2aa30b: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,310 | __main__ | ERROR | Error on task dc2aa30b: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,310 | src.models.trm_recursive | INFO | Encoding task 712bf12e
+2025-10-22 09:23:16,314 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 712bf12e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,314 | __main__ | ERROR | Error on task 712bf12e: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,315 | src.models.trm_recursive | INFO | Encoding task cb227835
+2025-10-22 09:23:16,319 | src.models.trm_recursive | ERROR | ❌ Failed to solve task cb227835: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,319 | __main__ | ERROR | Error on task cb227835: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,319 | src.models.trm_recursive | INFO | Encoding task cd3c21df
+2025-10-22 09:23:16,322 | src.models.trm_recursive | ERROR | ❌ Failed to solve task cd3c21df: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,322 | __main__ | ERROR | Error on task cd3c21df: Failed to encode images: 'TokenizerWrapper' object is not callable
+2025-10-22 09:23:16,322 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/50)
+  Avg Time: 0.01s
+  Total Time: 0.4s
+==================================================
+2025-10-22 09:23:16,323 | __main__ | INFO | Recursive results saved to results/recursive/results_50.json
+2025-10-22 09:23:16,324 | __main__ | INFO | 
+============================================================
+2025-10-22 09:23:16,324 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 09:23:16,324 | __main__ | INFO | ============================================================
+2025-10-22 10:13:54,925 | __main__ | INFO | ============================================================
+2025-10-22 10:13:54,925 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:13:54,925 | __main__ | INFO | ============================================================
+2025-10-22 10:13:54,925 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:13:54,929 | __main__ | INFO | Found 400 task files
+2025-10-22 10:13:54,962 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:13:54,963 | __main__ | INFO | Setting up models...
+2025-10-22 10:13:56,114 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:13:57,496 | src.models.qwen_embedder | WARNING | MLX-VLM load failed (
+AutoVideoProcessor requires the Torchvision library but it was not found in your environment. Check out the instructions on the
+installation page: https://pytorch.org/get-started/locally/ and follow the ones that match your environment.
+Please note that you may need to restart your runtime after installation.
+). Falling back to MLX-LM...
+2025-10-22 10:13:57,510 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-LM...
+2025-10-22 10:13:58,374 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-LM
+2025-10-22 10:13:58,375 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:13:58,375 | __main__ | INFO | 
+============================================================
+2025-10-22 10:13:58,375 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:13:58,375 | __main__ | INFO | ============================================================
+2025-10-22 10:13:58,376 | __main__ | INFO | Evaluating recursive on 50 tasks...
+2025-10-22 10:13:58,376 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:13:58,378 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f0afb749: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,378 | __main__ | ERROR | Error on task f0afb749: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,394 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:13:58,397 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94414823: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,397 | __main__ | ERROR | Error on task 94414823: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,397 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:13:58,410 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2e9a9d: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,411 | __main__ | ERROR | Error on task dc2e9a9d: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,411 | src.models.trm_recursive | INFO | Encoding task f83cb3f6
+2025-10-22 10:13:58,415 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f83cb3f6: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,415 | __main__ | ERROR | Error on task f83cb3f6: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,415 | src.models.trm_recursive | INFO | Encoding task baf41dbf
+2025-10-22 10:13:58,420 | src.models.trm_recursive | ERROR | ❌ Failed to solve task baf41dbf: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,420 | __main__ | ERROR | Error on task baf41dbf: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,420 | src.models.trm_recursive | INFO | Encoding task 93b4f4b3
+2025-10-22 10:13:58,423 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 93b4f4b3: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,423 | __main__ | ERROR | Error on task 93b4f4b3: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,423 | src.models.trm_recursive | INFO | Encoding task ff72ca3e
+2025-10-22 10:13:58,428 | src.models.trm_recursive | ERROR | ❌ Failed to solve task ff72ca3e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,428 | __main__ | ERROR | Error on task ff72ca3e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,429 | src.models.trm_recursive | INFO | Encoding task 50f325b5
+2025-10-22 10:13:58,437 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 50f325b5: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,437 | __main__ | ERROR | Error on task 50f325b5: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,437 | src.models.trm_recursive | INFO | Encoding task da515329
+2025-10-22 10:13:58,447 | src.models.trm_recursive | ERROR | ❌ Failed to solve task da515329: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,447 | __main__ | ERROR | Error on task da515329: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,447 | src.models.trm_recursive | INFO | Encoding task 60a26a3e
+2025-10-22 10:13:58,452 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 60a26a3e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,452 | __main__ | ERROR | Error on task 60a26a3e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,452 | src.models.trm_recursive | INFO | Encoding task 14754a24
+2025-10-22 10:13:58,461 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 14754a24: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,461 | __main__ | ERROR | Error on task 14754a24: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,461 | src.models.trm_recursive | INFO | Encoding task 4ff4c9da
+2025-10-22 10:13:58,474 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 4ff4c9da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,474 | __main__ | ERROR | Error on task 4ff4c9da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,474 | src.models.trm_recursive | INFO | Encoding task f9d67f8b
+2025-10-22 10:13:58,505 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f9d67f8b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,505 | __main__ | ERROR | Error on task f9d67f8b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,506 | src.models.trm_recursive | INFO | Encoding task 5ffb2104
+2025-10-22 10:13:58,507 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 5ffb2104: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,508 | __main__ | ERROR | Error on task 5ffb2104: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,508 | src.models.trm_recursive | INFO | Encoding task 2037f2c7
+2025-10-22 10:13:58,516 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 2037f2c7: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,516 | __main__ | ERROR | Error on task 2037f2c7: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,516 | src.models.trm_recursive | INFO | Encoding task 00dbd492
+2025-10-22 10:13:58,522 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 00dbd492: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,522 | __main__ | ERROR | Error on task 00dbd492: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,522 | src.models.trm_recursive | INFO | Encoding task 9c1e755f
+2025-10-22 10:13:58,526 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 9c1e755f: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,526 | __main__ | ERROR | Error on task 9c1e755f: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,527 | src.models.trm_recursive | INFO | Encoding task 6a11f6da
+2025-10-22 10:13:58,529 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6a11f6da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,529 | __main__ | ERROR | Error on task 6a11f6da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,529 | src.models.trm_recursive | INFO | Encoding task e760a62e
+2025-10-22 10:13:58,545 | src.models.trm_recursive | ERROR | ❌ Failed to solve task e760a62e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,545 | __main__ | ERROR | Error on task e760a62e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,546 | src.models.trm_recursive | INFO | Encoding task 7bb29440
+2025-10-22 10:13:58,555 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7bb29440: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,555 | __main__ | ERROR | Error on task 7bb29440: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,555 | src.models.trm_recursive | INFO | Encoding task 19bb5feb
+2025-10-22 10:13:58,559 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 19bb5feb: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,559 | __main__ | ERROR | Error on task 19bb5feb: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,559 | src.models.trm_recursive | INFO | Encoding task 6ad5bdfd
+2025-10-22 10:13:58,561 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6ad5bdfd: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,561 | __main__ | ERROR | Error on task 6ad5bdfd: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,561 | src.models.trm_recursive | INFO | Encoding task 891232d6
+2025-10-22 10:13:58,579 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 891232d6: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,579 | __main__ | ERROR | Error on task 891232d6: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,579 | src.models.trm_recursive | INFO | Encoding task 292dd178
+2025-10-22 10:13:58,582 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 292dd178: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,582 | __main__ | ERROR | Error on task 292dd178: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,582 | src.models.trm_recursive | INFO | Encoding task 67b4a34d
+2025-10-22 10:13:58,586 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 67b4a34d: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,586 | __main__ | ERROR | Error on task 67b4a34d: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,586 | src.models.trm_recursive | INFO | Encoding task 94be5b80
+2025-10-22 10:13:58,591 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94be5b80: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,591 | __main__ | ERROR | Error on task 94be5b80: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,591 | src.models.trm_recursive | INFO | Encoding task df8cc377
+2025-10-22 10:13:58,601 | src.models.trm_recursive | ERROR | ❌ Failed to solve task df8cc377: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,601 | __main__ | ERROR | Error on task df8cc377: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,601 | src.models.trm_recursive | INFO | Encoding task ce8d95cc
+2025-10-22 10:13:58,604 | src.models.trm_recursive | ERROR | ❌ Failed to solve task ce8d95cc: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,604 | __main__ | ERROR | Error on task ce8d95cc: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,604 | src.models.trm_recursive | INFO | Encoding task 72a961c9
+2025-10-22 10:13:58,608 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 72a961c9: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,608 | __main__ | ERROR | Error on task 72a961c9: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,609 | src.models.trm_recursive | INFO | Encoding task 6f473927
+2025-10-22 10:13:58,617 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6f473927: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,617 | __main__ | ERROR | Error on task 6f473927: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,617 | src.models.trm_recursive | INFO | Encoding task 18419cfa
+2025-10-22 10:13:58,645 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 18419cfa: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,646 | __main__ | ERROR | Error on task 18419cfa: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,646 | src.models.trm_recursive | INFO | Encoding task 45bbe264
+2025-10-22 10:13:58,654 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 45bbe264: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,654 | __main__ | ERROR | Error on task 45bbe264: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,655 | src.models.trm_recursive | INFO | Encoding task 7c8af763
+2025-10-22 10:13:58,658 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7c8af763: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,659 | __main__ | ERROR | Error on task 7c8af763: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,659 | src.models.trm_recursive | INFO | Encoding task f8be4b64
+2025-10-22 10:13:58,672 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f8be4b64: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,672 | __main__ | ERROR | Error on task f8be4b64: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,672 | src.models.trm_recursive | INFO | Encoding task e7dd8335
+2025-10-22 10:13:58,674 | src.models.trm_recursive | ERROR | ❌ Failed to solve task e7dd8335: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,674 | __main__ | ERROR | Error on task e7dd8335: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,674 | src.models.trm_recursive | INFO | Encoding task 103eff5b
+2025-10-22 10:13:58,680 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 103eff5b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,680 | __main__ | ERROR | Error on task 103eff5b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,681 | src.models.trm_recursive | INFO | Encoding task a57f2f04
+2025-10-22 10:13:58,692 | src.models.trm_recursive | ERROR | ❌ Failed to solve task a57f2f04: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,692 | __main__ | ERROR | Error on task a57f2f04: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,692 | src.models.trm_recursive | INFO | Encoding task 52fd389e
+2025-10-22 10:13:58,710 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 52fd389e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,710 | __main__ | ERROR | Error on task 52fd389e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,711 | src.models.trm_recursive | INFO | Encoding task 7d1f7ee8
+2025-10-22 10:13:58,725 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7d1f7ee8: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,725 | __main__ | ERROR | Error on task 7d1f7ee8: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,726 | src.models.trm_recursive | INFO | Encoding task 95a58926
+2025-10-22 10:13:58,737 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 95a58926: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,737 | __main__ | ERROR | Error on task 95a58926: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,737 | src.models.trm_recursive | INFO | Encoding task 8dae5dfc
+2025-10-22 10:13:58,748 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 8dae5dfc: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,748 | __main__ | ERROR | Error on task 8dae5dfc: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,748 | src.models.trm_recursive | INFO | Encoding task 2753e76c
+2025-10-22 10:13:58,752 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 2753e76c: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,752 | __main__ | ERROR | Error on task 2753e76c: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,752 | src.models.trm_recursive | INFO | Encoding task c6e1b8da
+2025-10-22 10:13:58,763 | src.models.trm_recursive | ERROR | ❌ Failed to solve task c6e1b8da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,763 | __main__ | ERROR | Error on task c6e1b8da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,763 | src.models.trm_recursive | INFO | Encoding task 516b51b7
+2025-10-22 10:13:58,768 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 516b51b7: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,768 | __main__ | ERROR | Error on task 516b51b7: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,768 | src.models.trm_recursive | INFO | Encoding task 351d6448
+2025-10-22 10:13:58,771 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 351d6448: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,771 | __main__ | ERROR | Error on task 351d6448: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,771 | src.models.trm_recursive | INFO | Encoding task c48954c1
+2025-10-22 10:13:58,772 | src.models.trm_recursive | ERROR | ❌ Failed to solve task c48954c1: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,772 | __main__ | ERROR | Error on task c48954c1: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,772 | src.models.trm_recursive | INFO | Encoding task dc2aa30b
+2025-10-22 10:13:58,775 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2aa30b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,775 | __main__ | ERROR | Error on task dc2aa30b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,776 | src.models.trm_recursive | INFO | Encoding task 712bf12e
+2025-10-22 10:13:58,780 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 712bf12e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,780 | __main__ | ERROR | Error on task 712bf12e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,780 | src.models.trm_recursive | INFO | Encoding task cb227835
+2025-10-22 10:13:58,785 | src.models.trm_recursive | ERROR | ❌ Failed to solve task cb227835: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,785 | __main__ | ERROR | Error on task cb227835: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,785 | src.models.trm_recursive | INFO | Encoding task cd3c21df
+2025-10-22 10:13:58,787 | src.models.trm_recursive | ERROR | ❌ Failed to solve task cd3c21df: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,787 | __main__ | ERROR | Error on task cd3c21df: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:13:58,787 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/50)
+  Avg Time: 0.01s
+  Total Time: 0.4s
+==================================================
+2025-10-22 10:13:58,788 | __main__ | INFO | Recursive results saved to results/recursive/results_50.json
+2025-10-22 10:13:58,788 | __main__ | INFO | 
+============================================================
+2025-10-22 10:13:58,788 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:13:58,788 | __main__ | INFO | ============================================================
+2025-10-22 10:15:25,625 | __main__ | INFO | ============================================================
+2025-10-22 10:15:25,625 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:15:25,625 | __main__ | INFO | ============================================================
+2025-10-22 10:15:25,625 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:15:25,629 | __main__ | INFO | Found 400 task files
+2025-10-22 10:15:25,665 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:15:25,665 | __main__ | INFO | Setting up models...
+2025-10-22 10:15:26,802 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:15:28,165 | src.models.qwen_embedder | WARNING | MLX-VLM load failed (
+AutoVideoProcessor requires the Torchvision library but it was not found in your environment. Check out the instructions on the
+installation page: https://pytorch.org/get-started/locally/ and follow the ones that match your environment.
+Please note that you may need to restart your runtime after installation.
+). Falling back to MLX-LM...
+2025-10-22 10:15:28,180 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-LM...
+2025-10-22 10:15:29,036 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-LM
+2025-10-22 10:15:29,036 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:15:29,036 | __main__ | INFO | 
+============================================================
+2025-10-22 10:15:29,036 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:15:29,036 | __main__ | INFO | ============================================================
+2025-10-22 10:15:29,037 | __main__ | INFO | Evaluating recursive on 50 tasks...
+2025-10-22 10:15:29,038 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:15:29,039 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f0afb749: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,039 | __main__ | ERROR | Error on task f0afb749: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,055 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:15:29,058 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94414823: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,058 | __main__ | ERROR | Error on task 94414823: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,058 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:15:29,071 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2e9a9d: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,071 | __main__ | ERROR | Error on task dc2e9a9d: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,072 | src.models.trm_recursive | INFO | Encoding task f83cb3f6
+2025-10-22 10:15:29,076 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f83cb3f6: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,076 | __main__ | ERROR | Error on task f83cb3f6: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,076 | src.models.trm_recursive | INFO | Encoding task baf41dbf
+2025-10-22 10:15:29,081 | src.models.trm_recursive | ERROR | ❌ Failed to solve task baf41dbf: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,081 | __main__ | ERROR | Error on task baf41dbf: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,081 | src.models.trm_recursive | INFO | Encoding task 93b4f4b3
+2025-10-22 10:15:29,084 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 93b4f4b3: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,084 | __main__ | ERROR | Error on task 93b4f4b3: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,084 | src.models.trm_recursive | INFO | Encoding task ff72ca3e
+2025-10-22 10:15:29,089 | src.models.trm_recursive | ERROR | ❌ Failed to solve task ff72ca3e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,089 | __main__ | ERROR | Error on task ff72ca3e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,089 | src.models.trm_recursive | INFO | Encoding task 50f325b5
+2025-10-22 10:15:29,098 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 50f325b5: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,098 | __main__ | ERROR | Error on task 50f325b5: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,098 | src.models.trm_recursive | INFO | Encoding task da515329
+2025-10-22 10:15:29,109 | src.models.trm_recursive | ERROR | ❌ Failed to solve task da515329: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,109 | __main__ | ERROR | Error on task da515329: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,109 | src.models.trm_recursive | INFO | Encoding task 60a26a3e
+2025-10-22 10:15:29,114 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 60a26a3e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,114 | __main__ | ERROR | Error on task 60a26a3e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,114 | src.models.trm_recursive | INFO | Encoding task 14754a24
+2025-10-22 10:15:29,123 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 14754a24: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,123 | __main__ | ERROR | Error on task 14754a24: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,123 | src.models.trm_recursive | INFO | Encoding task 4ff4c9da
+2025-10-22 10:15:29,136 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 4ff4c9da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,136 | __main__ | ERROR | Error on task 4ff4c9da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,136 | src.models.trm_recursive | INFO | Encoding task f9d67f8b
+2025-10-22 10:15:29,168 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f9d67f8b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,168 | __main__ | ERROR | Error on task f9d67f8b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,169 | src.models.trm_recursive | INFO | Encoding task 5ffb2104
+2025-10-22 10:15:29,171 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 5ffb2104: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,171 | __main__ | ERROR | Error on task 5ffb2104: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,171 | src.models.trm_recursive | INFO | Encoding task 2037f2c7
+2025-10-22 10:15:29,180 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 2037f2c7: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,180 | __main__ | ERROR | Error on task 2037f2c7: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,180 | src.models.trm_recursive | INFO | Encoding task 00dbd492
+2025-10-22 10:15:29,186 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 00dbd492: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,186 | __main__ | ERROR | Error on task 00dbd492: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,186 | src.models.trm_recursive | INFO | Encoding task 9c1e755f
+2025-10-22 10:15:29,189 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 9c1e755f: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,189 | __main__ | ERROR | Error on task 9c1e755f: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,189 | src.models.trm_recursive | INFO | Encoding task 6a11f6da
+2025-10-22 10:15:29,192 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6a11f6da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,192 | __main__ | ERROR | Error on task 6a11f6da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,192 | src.models.trm_recursive | INFO | Encoding task e760a62e
+2025-10-22 10:15:29,209 | src.models.trm_recursive | ERROR | ❌ Failed to solve task e760a62e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,209 | __main__ | ERROR | Error on task e760a62e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,209 | src.models.trm_recursive | INFO | Encoding task 7bb29440
+2025-10-22 10:15:29,219 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7bb29440: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,219 | __main__ | ERROR | Error on task 7bb29440: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,219 | src.models.trm_recursive | INFO | Encoding task 19bb5feb
+2025-10-22 10:15:29,222 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 19bb5feb: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,222 | __main__ | ERROR | Error on task 19bb5feb: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,223 | src.models.trm_recursive | INFO | Encoding task 6ad5bdfd
+2025-10-22 10:15:29,224 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6ad5bdfd: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,224 | __main__ | ERROR | Error on task 6ad5bdfd: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,224 | src.models.trm_recursive | INFO | Encoding task 891232d6
+2025-10-22 10:15:29,242 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 891232d6: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,242 | __main__ | ERROR | Error on task 891232d6: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,243 | src.models.trm_recursive | INFO | Encoding task 292dd178
+2025-10-22 10:15:29,245 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 292dd178: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,245 | __main__ | ERROR | Error on task 292dd178: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,245 | src.models.trm_recursive | INFO | Encoding task 67b4a34d
+2025-10-22 10:15:29,250 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 67b4a34d: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,250 | __main__ | ERROR | Error on task 67b4a34d: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,250 | src.models.trm_recursive | INFO | Encoding task 94be5b80
+2025-10-22 10:15:29,254 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94be5b80: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,254 | __main__ | ERROR | Error on task 94be5b80: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,255 | src.models.trm_recursive | INFO | Encoding task df8cc377
+2025-10-22 10:15:29,265 | src.models.trm_recursive | ERROR | ❌ Failed to solve task df8cc377: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,265 | __main__ | ERROR | Error on task df8cc377: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,265 | src.models.trm_recursive | INFO | Encoding task ce8d95cc
+2025-10-22 10:15:29,268 | src.models.trm_recursive | ERROR | ❌ Failed to solve task ce8d95cc: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,268 | __main__ | ERROR | Error on task ce8d95cc: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,268 | src.models.trm_recursive | INFO | Encoding task 72a961c9
+2025-10-22 10:15:29,271 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 72a961c9: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,271 | __main__ | ERROR | Error on task 72a961c9: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,271 | src.models.trm_recursive | INFO | Encoding task 6f473927
+2025-10-22 10:15:29,273 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6f473927: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,273 | __main__ | ERROR | Error on task 6f473927: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,273 | src.models.trm_recursive | INFO | Encoding task 18419cfa
+2025-10-22 10:15:29,284 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 18419cfa: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,284 | __main__ | ERROR | Error on task 18419cfa: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,284 | src.models.trm_recursive | INFO | Encoding task 45bbe264
+2025-10-22 10:15:29,290 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 45bbe264: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,290 | __main__ | ERROR | Error on task 45bbe264: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,290 | src.models.trm_recursive | INFO | Encoding task 7c8af763
+2025-10-22 10:15:29,293 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7c8af763: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,293 | __main__ | ERROR | Error on task 7c8af763: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,293 | src.models.trm_recursive | INFO | Encoding task f8be4b64
+2025-10-22 10:15:29,306 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f8be4b64: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,306 | __main__ | ERROR | Error on task f8be4b64: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,307 | src.models.trm_recursive | INFO | Encoding task e7dd8335
+2025-10-22 10:15:29,309 | src.models.trm_recursive | ERROR | ❌ Failed to solve task e7dd8335: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,309 | __main__ | ERROR | Error on task e7dd8335: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,309 | src.models.trm_recursive | INFO | Encoding task 103eff5b
+2025-10-22 10:15:29,316 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 103eff5b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,316 | __main__ | ERROR | Error on task 103eff5b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,316 | src.models.trm_recursive | INFO | Encoding task a57f2f04
+2025-10-22 10:15:29,327 | src.models.trm_recursive | ERROR | ❌ Failed to solve task a57f2f04: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,327 | __main__ | ERROR | Error on task a57f2f04: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,327 | src.models.trm_recursive | INFO | Encoding task 52fd389e
+2025-10-22 10:15:29,345 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 52fd389e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,345 | __main__ | ERROR | Error on task 52fd389e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,346 | src.models.trm_recursive | INFO | Encoding task 7d1f7ee8
+2025-10-22 10:15:29,360 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7d1f7ee8: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,360 | __main__ | ERROR | Error on task 7d1f7ee8: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,361 | src.models.trm_recursive | INFO | Encoding task 95a58926
+2025-10-22 10:15:29,372 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 95a58926: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,372 | __main__ | ERROR | Error on task 95a58926: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,372 | src.models.trm_recursive | INFO | Encoding task 8dae5dfc
+2025-10-22 10:15:29,383 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 8dae5dfc: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,383 | __main__ | ERROR | Error on task 8dae5dfc: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,384 | src.models.trm_recursive | INFO | Encoding task 2753e76c
+2025-10-22 10:15:29,388 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 2753e76c: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,388 | __main__ | ERROR | Error on task 2753e76c: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,388 | src.models.trm_recursive | INFO | Encoding task c6e1b8da
+2025-10-22 10:15:29,398 | src.models.trm_recursive | ERROR | ❌ Failed to solve task c6e1b8da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,398 | __main__ | ERROR | Error on task c6e1b8da: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,399 | src.models.trm_recursive | INFO | Encoding task 516b51b7
+2025-10-22 10:15:29,404 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 516b51b7: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,404 | __main__ | ERROR | Error on task 516b51b7: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,404 | src.models.trm_recursive | INFO | Encoding task 351d6448
+2025-10-22 10:15:29,407 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 351d6448: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,407 | __main__ | ERROR | Error on task 351d6448: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,407 | src.models.trm_recursive | INFO | Encoding task c48954c1
+2025-10-22 10:15:29,408 | src.models.trm_recursive | ERROR | ❌ Failed to solve task c48954c1: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,408 | __main__ | ERROR | Error on task c48954c1: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,408 | src.models.trm_recursive | INFO | Encoding task dc2aa30b
+2025-10-22 10:15:29,411 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2aa30b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,411 | __main__ | ERROR | Error on task dc2aa30b: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,411 | src.models.trm_recursive | INFO | Encoding task 712bf12e
+2025-10-22 10:15:29,416 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 712bf12e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,416 | __main__ | ERROR | Error on task 712bf12e: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,417 | src.models.trm_recursive | INFO | Encoding task cb227835
+2025-10-22 10:15:29,421 | src.models.trm_recursive | ERROR | ❌ Failed to solve task cb227835: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,421 | __main__ | ERROR | Error on task cb227835: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,421 | src.models.trm_recursive | INFO | Encoding task cd3c21df
+2025-10-22 10:15:29,423 | src.models.trm_recursive | ERROR | ❌ Failed to solve task cd3c21df: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,423 | __main__ | ERROR | Error on task cd3c21df: Failed to encode images: Processor does not support image preprocessing (no image_processor/process/callable)
+2025-10-22 10:15:29,424 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/50)
+  Avg Time: 0.01s
+  Total Time: 0.4s
+==================================================
+2025-10-22 10:15:29,424 | __main__ | INFO | Recursive results saved to results/recursive/results_50.json
+2025-10-22 10:15:29,424 | __main__ | INFO | 
+============================================================
+2025-10-22 10:15:29,424 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:15:29,424 | __main__ | INFO | ============================================================
+2025-10-22 10:16:38,283 | __main__ | INFO | ============================================================
+2025-10-22 10:16:38,283 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:16:38,283 | __main__ | INFO | ============================================================
+2025-10-22 10:16:38,283 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:16:38,286 | __main__ | INFO | Found 400 task files
+2025-10-22 10:16:38,320 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:16:38,320 | __main__ | INFO | Setting up models...
+2025-10-22 10:16:40,940 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:16:42,249 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:16:42,250 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:16:42,250 | __main__ | INFO | 
+============================================================
+2025-10-22 10:16:42,250 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:16:42,250 | __main__ | INFO | ============================================================
+2025-10-22 10:16:42,251 | __main__ | INFO | Evaluating recursive on 50 tasks...
+2025-10-22 10:16:42,252 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:16:42,253 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f0afb749: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,253 | __main__ | ERROR | Error on task f0afb749: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,255 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:16:42,258 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94414823: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,258 | __main__ | ERROR | Error on task 94414823: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,258 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:16:42,271 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2e9a9d: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,271 | __main__ | ERROR | Error on task dc2e9a9d: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,271 | src.models.trm_recursive | INFO | Encoding task f83cb3f6
+2025-10-22 10:16:42,276 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f83cb3f6: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,276 | __main__ | ERROR | Error on task f83cb3f6: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,276 | src.models.trm_recursive | INFO | Encoding task baf41dbf
+2025-10-22 10:16:42,281 | src.models.trm_recursive | ERROR | ❌ Failed to solve task baf41dbf: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,281 | __main__ | ERROR | Error on task baf41dbf: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,281 | src.models.trm_recursive | INFO | Encoding task 93b4f4b3
+2025-10-22 10:16:42,284 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 93b4f4b3: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,284 | __main__ | ERROR | Error on task 93b4f4b3: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,284 | src.models.trm_recursive | INFO | Encoding task ff72ca3e
+2025-10-22 10:16:42,289 | src.models.trm_recursive | ERROR | ❌ Failed to solve task ff72ca3e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,289 | __main__ | ERROR | Error on task ff72ca3e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,289 | src.models.trm_recursive | INFO | Encoding task 50f325b5
+2025-10-22 10:16:42,298 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 50f325b5: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,298 | __main__ | ERROR | Error on task 50f325b5: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,298 | src.models.trm_recursive | INFO | Encoding task da515329
+2025-10-22 10:16:42,308 | src.models.trm_recursive | ERROR | ❌ Failed to solve task da515329: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,308 | __main__ | ERROR | Error on task da515329: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,308 | src.models.trm_recursive | INFO | Encoding task 60a26a3e
+2025-10-22 10:16:42,313 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 60a26a3e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,313 | __main__ | ERROR | Error on task 60a26a3e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,313 | src.models.trm_recursive | INFO | Encoding task 14754a24
+2025-10-22 10:16:42,323 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 14754a24: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,323 | __main__ | ERROR | Error on task 14754a24: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,323 | src.models.trm_recursive | INFO | Encoding task 4ff4c9da
+2025-10-22 10:16:42,336 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 4ff4c9da: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,336 | __main__ | ERROR | Error on task 4ff4c9da: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,336 | src.models.trm_recursive | INFO | Encoding task f9d67f8b
+2025-10-22 10:16:42,367 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f9d67f8b: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,367 | __main__ | ERROR | Error on task f9d67f8b: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,368 | src.models.trm_recursive | INFO | Encoding task 5ffb2104
+2025-10-22 10:16:42,370 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 5ffb2104: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,370 | __main__ | ERROR | Error on task 5ffb2104: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,370 | src.models.trm_recursive | INFO | Encoding task 2037f2c7
+2025-10-22 10:16:42,379 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 2037f2c7: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,380 | __main__ | ERROR | Error on task 2037f2c7: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,380 | src.models.trm_recursive | INFO | Encoding task 00dbd492
+2025-10-22 10:16:42,386 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 00dbd492: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,386 | __main__ | ERROR | Error on task 00dbd492: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,386 | src.models.trm_recursive | INFO | Encoding task 9c1e755f
+2025-10-22 10:16:42,390 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 9c1e755f: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,390 | __main__ | ERROR | Error on task 9c1e755f: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,390 | src.models.trm_recursive | INFO | Encoding task 6a11f6da
+2025-10-22 10:16:42,393 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6a11f6da: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,393 | __main__ | ERROR | Error on task 6a11f6da: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,393 | src.models.trm_recursive | INFO | Encoding task e760a62e
+2025-10-22 10:16:42,410 | src.models.trm_recursive | ERROR | ❌ Failed to solve task e760a62e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,410 | __main__ | ERROR | Error on task e760a62e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,411 | src.models.trm_recursive | INFO | Encoding task 7bb29440
+2025-10-22 10:16:42,420 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7bb29440: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,420 | __main__ | ERROR | Error on task 7bb29440: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,421 | src.models.trm_recursive | INFO | Encoding task 19bb5feb
+2025-10-22 10:16:42,424 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 19bb5feb: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,424 | __main__ | ERROR | Error on task 19bb5feb: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,425 | src.models.trm_recursive | INFO | Encoding task 6ad5bdfd
+2025-10-22 10:16:42,426 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6ad5bdfd: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,426 | __main__ | ERROR | Error on task 6ad5bdfd: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,427 | src.models.trm_recursive | INFO | Encoding task 891232d6
+2025-10-22 10:16:42,445 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 891232d6: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,445 | __main__ | ERROR | Error on task 891232d6: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,446 | src.models.trm_recursive | INFO | Encoding task 292dd178
+2025-10-22 10:16:42,449 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 292dd178: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,449 | __main__ | ERROR | Error on task 292dd178: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,449 | src.models.trm_recursive | INFO | Encoding task 67b4a34d
+2025-10-22 10:16:42,453 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 67b4a34d: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,453 | __main__ | ERROR | Error on task 67b4a34d: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,453 | src.models.trm_recursive | INFO | Encoding task 94be5b80
+2025-10-22 10:16:42,458 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94be5b80: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,458 | __main__ | ERROR | Error on task 94be5b80: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,459 | src.models.trm_recursive | INFO | Encoding task df8cc377
+2025-10-22 10:16:42,469 | src.models.trm_recursive | ERROR | ❌ Failed to solve task df8cc377: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,469 | __main__ | ERROR | Error on task df8cc377: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,469 | src.models.trm_recursive | INFO | Encoding task ce8d95cc
+2025-10-22 10:16:42,472 | src.models.trm_recursive | ERROR | ❌ Failed to solve task ce8d95cc: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,472 | __main__ | ERROR | Error on task ce8d95cc: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,472 | src.models.trm_recursive | INFO | Encoding task 72a961c9
+2025-10-22 10:16:42,475 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 72a961c9: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,475 | __main__ | ERROR | Error on task 72a961c9: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,476 | src.models.trm_recursive | INFO | Encoding task 6f473927
+2025-10-22 10:16:42,477 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 6f473927: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,477 | __main__ | ERROR | Error on task 6f473927: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,477 | src.models.trm_recursive | INFO | Encoding task 18419cfa
+2025-10-22 10:16:42,488 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 18419cfa: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,488 | __main__ | ERROR | Error on task 18419cfa: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,488 | src.models.trm_recursive | INFO | Encoding task 45bbe264
+2025-10-22 10:16:42,494 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 45bbe264: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,494 | __main__ | ERROR | Error on task 45bbe264: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,495 | src.models.trm_recursive | INFO | Encoding task 7c8af763
+2025-10-22 10:16:42,497 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7c8af763: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,497 | __main__ | ERROR | Error on task 7c8af763: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,497 | src.models.trm_recursive | INFO | Encoding task f8be4b64
+2025-10-22 10:16:42,510 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f8be4b64: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,511 | __main__ | ERROR | Error on task f8be4b64: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,511 | src.models.trm_recursive | INFO | Encoding task e7dd8335
+2025-10-22 10:16:42,513 | src.models.trm_recursive | ERROR | ❌ Failed to solve task e7dd8335: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,513 | __main__ | ERROR | Error on task e7dd8335: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,513 | src.models.trm_recursive | INFO | Encoding task 103eff5b
+2025-10-22 10:16:42,519 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 103eff5b: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,519 | __main__ | ERROR | Error on task 103eff5b: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,519 | src.models.trm_recursive | INFO | Encoding task a57f2f04
+2025-10-22 10:16:42,531 | src.models.trm_recursive | ERROR | ❌ Failed to solve task a57f2f04: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,531 | __main__ | ERROR | Error on task a57f2f04: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,531 | src.models.trm_recursive | INFO | Encoding task 52fd389e
+2025-10-22 10:16:42,549 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 52fd389e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,549 | __main__ | ERROR | Error on task 52fd389e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,550 | src.models.trm_recursive | INFO | Encoding task 7d1f7ee8
+2025-10-22 10:16:42,564 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 7d1f7ee8: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,564 | __main__ | ERROR | Error on task 7d1f7ee8: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,564 | src.models.trm_recursive | INFO | Encoding task 95a58926
+2025-10-22 10:16:42,576 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 95a58926: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,576 | __main__ | ERROR | Error on task 95a58926: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,576 | src.models.trm_recursive | INFO | Encoding task 8dae5dfc
+2025-10-22 10:16:42,587 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 8dae5dfc: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,587 | __main__ | ERROR | Error on task 8dae5dfc: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,587 | src.models.trm_recursive | INFO | Encoding task 2753e76c
+2025-10-22 10:16:42,592 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 2753e76c: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,592 | __main__ | ERROR | Error on task 2753e76c: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,592 | src.models.trm_recursive | INFO | Encoding task c6e1b8da
+2025-10-22 10:16:42,602 | src.models.trm_recursive | ERROR | ❌ Failed to solve task c6e1b8da: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,603 | __main__ | ERROR | Error on task c6e1b8da: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,603 | src.models.trm_recursive | INFO | Encoding task 516b51b7
+2025-10-22 10:16:42,608 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 516b51b7: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,608 | __main__ | ERROR | Error on task 516b51b7: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,609 | src.models.trm_recursive | INFO | Encoding task 351d6448
+2025-10-22 10:16:42,612 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 351d6448: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,612 | __main__ | ERROR | Error on task 351d6448: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,612 | src.models.trm_recursive | INFO | Encoding task c48954c1
+2025-10-22 10:16:42,613 | src.models.trm_recursive | ERROR | ❌ Failed to solve task c48954c1: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,613 | __main__ | ERROR | Error on task c48954c1: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,613 | src.models.trm_recursive | INFO | Encoding task dc2aa30b
+2025-10-22 10:16:42,616 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2aa30b: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,616 | __main__ | ERROR | Error on task dc2aa30b: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,616 | src.models.trm_recursive | INFO | Encoding task 712bf12e
+2025-10-22 10:16:42,621 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 712bf12e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,621 | __main__ | ERROR | Error on task 712bf12e: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,621 | src.models.trm_recursive | INFO | Encoding task cb227835
+2025-10-22 10:16:42,626 | src.models.trm_recursive | ERROR | ❌ Failed to solve task cb227835: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,626 | __main__ | ERROR | Error on task cb227835: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,626 | src.models.trm_recursive | INFO | Encoding task cd3c21df
+2025-10-22 10:16:42,629 | src.models.trm_recursive | ERROR | ❌ Failed to solve task cd3c21df: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,629 | __main__ | ERROR | Error on task cd3c21df: Failed to encode images: Only returning PyTorch tensors is currently supported.
+2025-10-22 10:16:42,629 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/50)
+  Avg Time: 0.01s
+  Total Time: 0.4s
+==================================================
+2025-10-22 10:16:42,629 | __main__ | INFO | Recursive results saved to results/recursive/results_50.json
+2025-10-22 10:16:42,629 | __main__ | INFO | 
+============================================================
+2025-10-22 10:16:42,629 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:16:42,629 | __main__ | INFO | ============================================================
+2025-10-22 10:17:49,518 | __main__ | INFO | ============================================================
+2025-10-22 10:17:49,518 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:17:49,518 | __main__ | INFO | ============================================================
+2025-10-22 10:17:49,518 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:17:49,520 | __main__ | INFO | Found 400 task files
+2025-10-22 10:17:49,555 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:17:49,555 | __main__ | INFO | Setting up models...
+2025-10-22 10:17:50,783 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:17:52,114 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:17:52,114 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:17:52,114 | __main__ | INFO | 
+============================================================
+2025-10-22 10:17:52,114 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:17:52,114 | __main__ | INFO | ============================================================
+2025-10-22 10:17:52,114 | __main__ | INFO | Evaluating recursive on 3 tasks...
+2025-10-22 10:17:52,115 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:17:52,140 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f0afb749: Failed to encode images: Invalid type transformers.image_processing_base.BatchFeature received in array initialization.
+2025-10-22 10:17:52,140 | __main__ | ERROR | Error on task f0afb749: Failed to encode images: Invalid type transformers.image_processing_base.BatchFeature received in array initialization.
+2025-10-22 10:17:52,142 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:17:52,151 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94414823: Failed to encode images: Invalid type transformers.image_processing_base.BatchFeature received in array initialization.
+2025-10-22 10:17:52,151 | __main__ | ERROR | Error on task 94414823: Failed to encode images: Invalid type transformers.image_processing_base.BatchFeature received in array initialization.
+2025-10-22 10:17:52,152 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:17:52,197 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2e9a9d: Failed to encode images: Invalid type transformers.image_processing_base.BatchFeature received in array initialization.
+2025-10-22 10:17:52,197 | __main__ | ERROR | Error on task dc2e9a9d: Failed to encode images: Invalid type transformers.image_processing_base.BatchFeature received in array initialization.
+2025-10-22 10:17:52,199 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/3)
+  Avg Time: 0.03s
+  Total Time: 0.1s
+==================================================
+2025-10-22 10:17:52,200 | __main__ | INFO | Recursive results saved to results/recursive/results_3.json
+2025-10-22 10:17:52,200 | __main__ | INFO | 
+============================================================
+2025-10-22 10:17:52,200 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:17:52,200 | __main__ | INFO | ============================================================
+2025-10-22 10:18:29,350 | __main__ | INFO | ============================================================
+2025-10-22 10:18:29,350 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:18:29,351 | __main__ | INFO | ============================================================
+2025-10-22 10:18:29,351 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:18:29,353 | __main__ | INFO | Found 400 task files
+2025-10-22 10:18:29,394 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:18:29,394 | __main__ | INFO | Setting up models...
+2025-10-22 10:18:30,727 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:18:32,233 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:18:32,234 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:18:32,234 | __main__ | INFO | 
+============================================================
+2025-10-22 10:18:32,234 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:18:32,234 | __main__ | INFO | ============================================================
+2025-10-22 10:18:32,234 | __main__ | INFO | Evaluating recursive on 3 tasks...
+2025-10-22 10:18:32,235 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:18:32,247 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f0afb749: Failed to encode images: VisionModel.__call__() missing 1 required positional argument: 'grid_thw'
+2025-10-22 10:18:32,247 | __main__ | ERROR | Error on task f0afb749: Failed to encode images: VisionModel.__call__() missing 1 required positional argument: 'grid_thw'
+2025-10-22 10:18:32,250 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:18:32,260 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94414823: Failed to encode images: VisionModel.__call__() missing 1 required positional argument: 'grid_thw'
+2025-10-22 10:18:32,260 | __main__ | ERROR | Error on task 94414823: Failed to encode images: VisionModel.__call__() missing 1 required positional argument: 'grid_thw'
+2025-10-22 10:18:32,261 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:18:32,324 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2e9a9d: Failed to encode images: VisionModel.__call__() missing 1 required positional argument: 'grid_thw'
+2025-10-22 10:18:32,324 | __main__ | ERROR | Error on task dc2e9a9d: Failed to encode images: VisionModel.__call__() missing 1 required positional argument: 'grid_thw'
+2025-10-22 10:18:32,327 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/3)
+  Avg Time: 0.03s
+  Total Time: 0.1s
+==================================================
+2025-10-22 10:18:32,327 | __main__ | INFO | Recursive results saved to results/recursive/results_3.json
+2025-10-22 10:18:32,327 | __main__ | INFO | 
+============================================================
+2025-10-22 10:18:32,327 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:18:32,327 | __main__ | INFO | ============================================================
+2025-10-22 10:20:16,994 | __main__ | INFO | ============================================================
+2025-10-22 10:20:16,994 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:20:16,994 | __main__ | INFO | ============================================================
+2025-10-22 10:20:16,994 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:20:16,997 | __main__ | INFO | Found 400 task files
+2025-10-22 10:20:17,036 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:20:17,036 | __main__ | INFO | Setting up models...
+2025-10-22 10:20:18,393 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:20:19,964 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:20:19,965 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:20:19,965 | __main__ | INFO | 
+============================================================
+2025-10-22 10:20:19,965 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:20:19,965 | __main__ | INFO | ============================================================
+2025-10-22 10:20:19,966 | __main__ | INFO | Evaluating recursive on 3 tasks...
+2025-10-22 10:20:19,967 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:20:20,209 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f0afb749: Failed to encode images: 'tuple' object has no attribute 'shape'
+2025-10-22 10:20:20,209 | __main__ | ERROR | Error on task f0afb749: Failed to encode images: 'tuple' object has no attribute 'shape'
+2025-10-22 10:20:20,213 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:20:20,324 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94414823: Failed to encode images: 'tuple' object has no attribute 'shape'
+2025-10-22 10:20:20,325 | __main__ | ERROR | Error on task 94414823: Failed to encode images: 'tuple' object has no attribute 'shape'
+2025-10-22 10:20:20,326 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:20:20,509 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2e9a9d: Failed to encode images: 'tuple' object has no attribute 'shape'
+2025-10-22 10:20:20,509 | __main__ | ERROR | Error on task dc2e9a9d: Failed to encode images: 'tuple' object has no attribute 'shape'
+2025-10-22 10:20:20,513 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/3)
+  Avg Time: 0.18s
+  Total Time: 0.5s
+==================================================
+2025-10-22 10:20:20,514 | __main__ | INFO | Recursive results saved to results/recursive/results_3.json
+2025-10-22 10:20:20,514 | __main__ | INFO | 
+============================================================
+2025-10-22 10:20:20,514 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:20:20,514 | __main__ | INFO | ============================================================
+2025-10-22 10:21:02,015 | __main__ | INFO | ============================================================
+2025-10-22 10:21:02,015 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:21:02,015 | __main__ | INFO | ============================================================
+2025-10-22 10:21:02,015 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:21:02,018 | __main__ | INFO | Found 400 task files
+2025-10-22 10:21:02,055 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:21:02,055 | __main__ | INFO | Setting up models...
+2025-10-22 10:21:03,400 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:21:04,745 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:21:04,745 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:21:04,745 | __main__ | INFO | 
+============================================================
+2025-10-22 10:21:04,745 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:21:04,745 | __main__ | INFO | ============================================================
+2025-10-22 10:21:04,745 | __main__ | INFO | Evaluating recursive on 3 tasks...
+2025-10-22 10:21:04,746 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:21:06,207 | src.models.trm_recursive | INFO |   Initial x norm: 19.0784
+2025-10-22 10:21:06,209 | src.models.trm_recursive | ERROR | ❌ Failed to solve task f0afb749: [addmm] Last dimension of first input with shape (1,2560) must match second to last dimension of second input with shape (2048,768).
+2025-10-22 10:21:06,209 | __main__ | ERROR | Error on task f0afb749: [addmm] Last dimension of first input with shape (1,2560) must match second to last dimension of second input with shape (2048,768).
+2025-10-22 10:21:06,232 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:21:07,633 | src.models.trm_recursive | INFO |   Initial x norm: 19.4540
+2025-10-22 10:21:07,633 | src.models.trm_recursive | ERROR | ❌ Failed to solve task 94414823: [addmm] Last dimension of first input with shape (1,2560) must match second to last dimension of second input with shape (2048,768).
+2025-10-22 10:21:07,633 | __main__ | ERROR | Error on task 94414823: [addmm] Last dimension of first input with shape (1,2560) must match second to last dimension of second input with shape (2048,768).
+2025-10-22 10:21:07,653 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:21:24,183 | src.models.trm_recursive | INFO |   Initial x norm: 15.3987
+2025-10-22 10:21:24,183 | src.models.trm_recursive | ERROR | ❌ Failed to solve task dc2e9a9d: [addmm] Last dimension of first input with shape (1,2560) must match second to last dimension of second input with shape (2048,768).
+2025-10-22 10:21:24,184 | __main__ | ERROR | Error on task dc2e9a9d: [addmm] Last dimension of first input with shape (1,2560) must match second to last dimension of second input with shape (2048,768).
+2025-10-22 10:21:24,225 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/3)
+  Avg Time: 6.47s
+  Total Time: 19.4s
+==================================================
+2025-10-22 10:21:24,226 | __main__ | INFO | Recursive results saved to results/recursive/results_3.json
+2025-10-22 10:21:24,226 | __main__ | INFO | 
+============================================================
+2025-10-22 10:21:24,226 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:21:24,226 | __main__ | INFO | ============================================================
+2025-10-22 10:22:09,216 | __main__ | INFO | ============================================================
+2025-10-22 10:22:09,216 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:22:09,216 | __main__ | INFO | ============================================================
+2025-10-22 10:22:09,216 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:22:09,219 | __main__ | INFO | Found 400 task files
+2025-10-22 10:22:09,297 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:22:09,297 | __main__ | INFO | Setting up models...
+2025-10-22 10:22:11,060 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:22:12,415 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:22:12,482 | __main__ | INFO | Detected embedder dimension: 2560
+2025-10-22 10:22:12,482 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:22:12,482 | __main__ | INFO | 
+============================================================
+2025-10-22 10:22:12,482 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:22:12,482 | __main__ | INFO | ============================================================
+2025-10-22 10:22:12,482 | __main__ | INFO | Evaluating recursive on 3 tasks...
+2025-10-22 10:22:12,483 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:22:13,596 | src.models.trm_recursive | INFO |   Initial x norm: 19.0784
+2025-10-22 10:22:13,615 | src.models.trm_recursive | INFO |   Projected x norm: 5.9389
+2025-10-22 10:22:13,615 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:22:13,615 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:22:13,736 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1250.1443
+2025-10-22 10:22:13,736 | src.models.trm_recursive | INFO | Decoding to grid (3, 3)
+2025-10-22 10:22:13,743 | src.models.trm_recursive | INFO | ✅ Task f0afb749 solved
+2025-10-22 10:22:13,756 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:22:15,131 | src.models.trm_recursive | INFO |   Initial x norm: 19.4540
+2025-10-22 10:22:15,132 | src.models.trm_recursive | INFO |   Projected x norm: 6.1048
+2025-10-22 10:22:15,132 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:22:15,132 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:22:15,265 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1248.5430
+2025-10-22 10:22:15,265 | src.models.trm_recursive | INFO | Decoding to grid (10, 10)
+2025-10-22 10:22:15,267 | src.models.trm_recursive | INFO | ✅ Task 94414823 solved
+2025-10-22 10:22:15,280 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:22:31,321 | src.models.trm_recursive | INFO |   Initial x norm: 15.3987
+2025-10-22 10:22:31,323 | src.models.trm_recursive | INFO |   Projected x norm: 4.8148
+2025-10-22 10:22:31,323 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:22:31,323 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:22:31,456 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1249.4456
+2025-10-22 10:22:31,456 | src.models.trm_recursive | INFO | Decoding to grid (28, 29)
+2025-10-22 10:22:31,458 | src.models.trm_recursive | INFO | ✅ Task dc2e9a9d solved
+2025-10-22 10:22:31,487 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/3)
+  Avg Time: 6.32s
+  Total Time: 18.9s
+==================================================
+2025-10-22 10:22:31,488 | __main__ | INFO | Recursive results saved to results/recursive/results_3.json
+2025-10-22 10:22:31,488 | __main__ | INFO | 
+============================================================
+2025-10-22 10:22:31,488 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:22:31,488 | __main__ | INFO | ============================================================
+2025-10-22 10:23:00,613 | __main__ | INFO | ============================================================
+2025-10-22 10:23:00,613 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:23:00,613 | __main__ | INFO | ============================================================
+2025-10-22 10:23:00,613 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:23:00,616 | __main__ | INFO | Found 400 task files
+2025-10-22 10:23:00,691 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:23:00,691 | __main__ | INFO | Setting up models...
+2025-10-22 10:23:02,411 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:23:03,708 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:23:03,744 | __main__ | INFO | Detected embedder dimension: 2560
+2025-10-22 10:23:03,745 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:23:03,745 | __main__ | INFO | 
+============================================================
+2025-10-22 10:23:03,745 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:23:03,745 | __main__ | INFO | ============================================================
+2025-10-22 10:23:03,745 | __main__ | INFO | Evaluating recursive on 50 tasks...
+2025-10-22 10:23:03,745 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:23:04,820 | src.models.trm_recursive | INFO |   Initial x norm: 19.0784
+2025-10-22 10:23:04,828 | src.models.trm_recursive | INFO |   Projected x norm: 6.0834
+2025-10-22 10:23:04,828 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:04,828 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:04,955 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1162.8011
+2025-10-22 10:23:04,955 | src.models.trm_recursive | INFO | Decoding to grid (3, 3)
+2025-10-22 10:23:04,963 | src.models.trm_recursive | INFO | ✅ Task f0afb749 solved
+2025-10-22 10:23:04,993 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:23:06,358 | src.models.trm_recursive | INFO |   Initial x norm: 19.4540
+2025-10-22 10:23:06,358 | src.models.trm_recursive | INFO |   Projected x norm: 6.1491
+2025-10-22 10:23:06,358 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:06,358 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:06,478 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1135.0345
+2025-10-22 10:23:06,479 | src.models.trm_recursive | INFO | Decoding to grid (10, 10)
+2025-10-22 10:23:06,482 | src.models.trm_recursive | INFO | ✅ Task 94414823 solved
+2025-10-22 10:23:06,504 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:23:21,166 | src.models.trm_recursive | INFO |   Initial x norm: 15.3987
+2025-10-22 10:23:21,167 | src.models.trm_recursive | INFO |   Projected x norm: 4.9502
+2025-10-22 10:23:21,167 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:21,167 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:21,288 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1143.5856
+2025-10-22 10:23:21,288 | src.models.trm_recursive | INFO | Decoding to grid (28, 29)
+2025-10-22 10:23:21,290 | src.models.trm_recursive | INFO | ✅ Task dc2e9a9d solved
+2025-10-22 10:23:21,318 | src.models.trm_recursive | INFO | Encoding task f83cb3f6
+2025-10-22 10:23:23,877 | src.models.trm_recursive | INFO |   Initial x norm: 18.7660
+2025-10-22 10:23:23,877 | src.models.trm_recursive | INFO |   Projected x norm: 6.0036
+2025-10-22 10:23:23,877 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:23,878 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:23,998 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1155.7640
+2025-10-22 10:23:23,998 | src.models.trm_recursive | INFO | Decoding to grid (10, 15)
+2025-10-22 10:23:24,000 | src.models.trm_recursive | INFO | ✅ Task f83cb3f6 solved
+2025-10-22 10:23:24,012 | src.models.trm_recursive | INFO | Encoding task baf41dbf
+2025-10-22 10:23:27,211 | src.models.trm_recursive | INFO |   Initial x norm: 16.4427
+2025-10-22 10:23:27,212 | src.models.trm_recursive | INFO |   Projected x norm: 5.2186
+2025-10-22 10:23:27,212 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:27,212 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:27,336 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1156.8960
+2025-10-22 10:23:27,336 | src.models.trm_recursive | INFO | Decoding to grid (16, 17)
+2025-10-22 10:23:27,338 | src.models.trm_recursive | INFO | ✅ Task baf41dbf solved
+2025-10-22 10:23:27,348 | src.models.trm_recursive | INFO | Encoding task 93b4f4b3
+2025-10-22 10:23:28,481 | src.models.trm_recursive | INFO |   Initial x norm: 19.0867
+2025-10-22 10:23:28,482 | src.models.trm_recursive | INFO |   Projected x norm: 6.1085
+2025-10-22 10:23:28,482 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:28,482 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:28,601 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1178.2485
+2025-10-22 10:23:28,601 | src.models.trm_recursive | INFO | Decoding to grid (17, 10)
+2025-10-22 10:23:28,603 | src.models.trm_recursive | INFO | ✅ Task 93b4f4b3 solved
+2025-10-22 10:23:28,615 | src.models.trm_recursive | INFO | Encoding task ff72ca3e
+2025-10-22 10:23:32,053 | src.models.trm_recursive | INFO |   Initial x norm: 18.1817
+2025-10-22 10:23:32,054 | src.models.trm_recursive | INFO |   Projected x norm: 5.8286
+2025-10-22 10:23:32,054 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:32,054 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:32,182 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1147.5299
+2025-10-22 10:23:32,182 | src.models.trm_recursive | INFO | Decoding to grid (30, 20)
+2025-10-22 10:23:32,183 | src.models.trm_recursive | INFO | ✅ Task ff72ca3e solved
+2025-10-22 10:23:32,194 | src.models.trm_recursive | INFO | Encoding task 50f325b5
+2025-10-22 10:23:46,473 | __main__ | INFO | ============================================================
+2025-10-22 10:23:46,473 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:23:46,474 | __main__ | INFO | ============================================================
+2025-10-22 10:23:46,474 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:23:46,477 | __main__ | INFO | Found 400 task files
+2025-10-22 10:23:46,553 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:23:46,553 | __main__ | INFO | Setting up models...
+2025-10-22 10:23:48,296 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:23:49,617 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:23:49,650 | __main__ | INFO | Detected embedder dimension: 2560
+2025-10-22 10:23:49,650 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:23:49,651 | __main__ | INFO | 
+============================================================
+2025-10-22 10:23:49,651 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:23:49,651 | __main__ | INFO | ============================================================
+2025-10-22 10:23:49,651 | __main__ | INFO | Evaluating recursive on 5 tasks...
+2025-10-22 10:23:49,651 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:23:50,748 | src.models.trm_recursive | INFO |   Initial x norm: 19.0784
+2025-10-22 10:23:50,765 | src.models.trm_recursive | INFO |   Projected x norm: 5.9983
+2025-10-22 10:23:50,765 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:50,765 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:50,895 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1208.2600
+2025-10-22 10:23:50,895 | src.models.trm_recursive | INFO | Decoding to grid (3, 3)
+2025-10-22 10:23:50,901 | src.models.trm_recursive | INFO | ✅ Task f0afb749 solved
+2025-10-22 10:23:50,919 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:23:52,285 | src.models.trm_recursive | INFO |   Initial x norm: 19.4540
+2025-10-22 10:23:52,286 | src.models.trm_recursive | INFO |   Projected x norm: 6.1164
+2025-10-22 10:23:52,286 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:23:52,286 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:23:52,414 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1189.3806
+2025-10-22 10:23:52,414 | src.models.trm_recursive | INFO | Decoding to grid (10, 10)
+2025-10-22 10:23:52,415 | src.models.trm_recursive | INFO | ✅ Task 94414823 solved
+2025-10-22 10:23:52,429 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:24:09,537 | src.models.trm_recursive | INFO |   Initial x norm: 15.3987
+2025-10-22 10:24:09,538 | src.models.trm_recursive | INFO |   Projected x norm: 4.8569
+2025-10-22 10:24:09,538 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:24:09,538 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:24:09,669 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1222.2134
+2025-10-22 10:24:09,669 | src.models.trm_recursive | INFO | Decoding to grid (28, 29)
+2025-10-22 10:24:09,670 | src.models.trm_recursive | INFO | ✅ Task dc2e9a9d solved
+2025-10-22 10:24:09,704 | src.models.trm_recursive | INFO | Encoding task f83cb3f6
+2025-10-22 10:24:13,044 | src.models.trm_recursive | INFO |   Initial x norm: 18.7660
+2025-10-22 10:24:13,045 | src.models.trm_recursive | INFO |   Projected x norm: 5.8665
+2025-10-22 10:24:13,045 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:24:13,045 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:24:13,166 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1205.7017
+2025-10-22 10:24:13,166 | src.models.trm_recursive | INFO | Decoding to grid (10, 15)
+2025-10-22 10:24:13,167 | src.models.trm_recursive | INFO | ✅ Task f83cb3f6 solved
+2025-10-22 10:24:13,176 | src.models.trm_recursive | INFO | Encoding task baf41dbf
+2025-10-22 10:24:17,259 | src.models.trm_recursive | INFO |   Initial x norm: 16.4427
+2025-10-22 10:24:17,261 | src.models.trm_recursive | INFO |   Projected x norm: 5.1493
+2025-10-22 10:24:17,261 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:24:17,261 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:24:17,411 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1247.4255
+2025-10-22 10:24:17,412 | src.models.trm_recursive | INFO | Decoding to grid (16, 17)
+2025-10-22 10:24:17,413 | src.models.trm_recursive | INFO | ✅ Task baf41dbf solved
+2025-10-22 10:24:17,427 | __main__ | INFO | 
+==================================================
+RECURSIVE Results:
+  Accuracy: 0.00% (0/5)
+  Avg Time: 5.54s
+  Total Time: 27.7s
+==================================================
+2025-10-22 10:24:17,428 | __main__ | INFO | Recursive results saved to results/recursive/results_5.json
+2025-10-22 10:24:17,428 | __main__ | INFO | 
+============================================================
+2025-10-22 10:24:17,428 | __main__ | INFO | ✅ Evaluation complete!
+2025-10-22 10:24:17,428 | __main__ | INFO | ============================================================
+2025-10-22 10:24:41,116 | __main__ | INFO | ============================================================
+2025-10-22 10:24:41,116 | __main__ | INFO | TRM Pure Embedding-Space Recursive Reasoning Experiment
+2025-10-22 10:24:41,116 | __main__ | INFO | ============================================================
+2025-10-22 10:24:41,116 | __main__ | INFO | Loading dataset from data/ARC-AGI/data/evaluation...
+2025-10-22 10:24:41,119 | __main__ | INFO | Found 400 task files
+2025-10-22 10:24:41,193 | __main__ | INFO | ✅ Loaded 400 tasks
+2025-10-22 10:24:41,193 | __main__ | INFO | Setting up models...
+2025-10-22 10:24:42,743 | src.models.qwen_embedder | INFO | Loading mlx-community/Qwen3-VL-4B-Instruct-8bit with MLX-VLM...
+2025-10-22 10:24:44,069 | src.models.qwen_embedder | INFO | ✅ Model loaded successfully with MLX-VLM
+2025-10-22 10:24:44,107 | __main__ | INFO | Detected embedder dimension: 2560
+2025-10-22 10:24:44,107 | __main__ | INFO | ✅ All models loaded
+2025-10-22 10:24:44,107 | __main__ | INFO | 
+============================================================
+2025-10-22 10:24:44,107 | __main__ | INFO | RECURSIVE EVALUATION (16 steps)
+2025-10-22 10:24:44,107 | __main__ | INFO | ============================================================
+2025-10-22 10:24:44,108 | __main__ | INFO | Evaluating recursive on 50 tasks...
+2025-10-22 10:24:44,108 | src.models.trm_recursive | INFO | Encoding task f0afb749
+2025-10-22 10:24:45,331 | src.models.trm_recursive | INFO |   Initial x norm: 19.0784
+2025-10-22 10:24:45,351 | src.models.trm_recursive | INFO |   Projected x norm: 6.0134
+2025-10-22 10:24:45,351 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:24:45,351 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:24:45,492 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1294.7942
+2025-10-22 10:24:45,492 | src.models.trm_recursive | INFO | Decoding to grid (3, 3)
+2025-10-22 10:24:45,499 | src.models.trm_recursive | INFO | ✅ Task f0afb749 solved
+2025-10-22 10:24:45,521 | src.models.trm_recursive | INFO | Encoding task 94414823
+2025-10-22 10:24:47,316 | src.models.trm_recursive | INFO |   Initial x norm: 19.4540
+2025-10-22 10:24:47,319 | src.models.trm_recursive | INFO |   Projected x norm: 6.1587
+2025-10-22 10:24:47,320 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:24:47,320 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:24:47,462 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1292.0830
+2025-10-22 10:24:47,462 | src.models.trm_recursive | INFO | Decoding to grid (10, 10)
+2025-10-22 10:24:47,464 | src.models.trm_recursive | INFO | ✅ Task 94414823 solved
+2025-10-22 10:24:47,480 | src.models.trm_recursive | INFO | Encoding task dc2e9a9d
+2025-10-22 10:25:07,604 | src.models.trm_recursive | INFO |   Initial x norm: 15.3987
+2025-10-22 10:25:07,604 | src.models.trm_recursive | INFO |   Projected x norm: 4.7947
+2025-10-22 10:25:07,604 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:07,604 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:07,734 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1312.4574
+2025-10-22 10:25:07,735 | src.models.trm_recursive | INFO | Decoding to grid (28, 29)
+2025-10-22 10:25:07,737 | src.models.trm_recursive | INFO | ✅ Task dc2e9a9d solved
+2025-10-22 10:25:07,772 | src.models.trm_recursive | INFO | Encoding task f83cb3f6
+2025-10-22 10:25:11,239 | src.models.trm_recursive | INFO |   Initial x norm: 18.7660
+2025-10-22 10:25:11,239 | src.models.trm_recursive | INFO |   Projected x norm: 5.8513
+2025-10-22 10:25:11,239 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:11,239 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:11,368 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1298.2137
+2025-10-22 10:25:11,369 | src.models.trm_recursive | INFO | Decoding to grid (10, 15)
+2025-10-22 10:25:11,370 | src.models.trm_recursive | INFO | ✅ Task f83cb3f6 solved
+2025-10-22 10:25:11,394 | src.models.trm_recursive | INFO | Encoding task baf41dbf
+2025-10-22 10:25:15,335 | src.models.trm_recursive | INFO |   Initial x norm: 16.4427
+2025-10-22 10:25:15,336 | src.models.trm_recursive | INFO |   Projected x norm: 5.1882
+2025-10-22 10:25:15,336 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:15,336 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:15,470 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1317.5602
+2025-10-22 10:25:15,470 | src.models.trm_recursive | INFO | Decoding to grid (16, 17)
+2025-10-22 10:25:15,473 | src.models.trm_recursive | INFO | ✅ Task baf41dbf solved
+2025-10-22 10:25:15,496 | src.models.trm_recursive | INFO | Encoding task 93b4f4b3
+2025-10-22 10:25:16,812 | src.models.trm_recursive | INFO |   Initial x norm: 19.0867
+2025-10-22 10:25:16,813 | src.models.trm_recursive | INFO |   Projected x norm: 5.9800
+2025-10-22 10:25:16,814 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:16,814 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:16,946 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1320.6639
+2025-10-22 10:25:16,946 | src.models.trm_recursive | INFO | Decoding to grid (17, 10)
+2025-10-22 10:25:16,948 | src.models.trm_recursive | INFO | ✅ Task 93b4f4b3 solved
+2025-10-22 10:25:16,979 | src.models.trm_recursive | INFO | Encoding task ff72ca3e
+2025-10-22 10:25:21,408 | src.models.trm_recursive | INFO |   Initial x norm: 18.1817
+2025-10-22 10:25:21,408 | src.models.trm_recursive | INFO |   Projected x norm: 5.6139
+2025-10-22 10:25:21,409 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:21,409 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:21,531 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1298.5527
+2025-10-22 10:25:21,531 | src.models.trm_recursive | INFO | Decoding to grid (30, 20)
+2025-10-22 10:25:21,532 | src.models.trm_recursive | INFO | ✅ Task ff72ca3e solved
+2025-10-22 10:25:21,541 | src.models.trm_recursive | INFO | Encoding task 50f325b5
+2025-10-22 10:25:31,247 | src.models.trm_recursive | INFO |   Initial x norm: 22.0743
+2025-10-22 10:25:31,248 | src.models.trm_recursive | INFO |   Projected x norm: 7.0740
+2025-10-22 10:25:31,249 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:31,249 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:31,378 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1296.6105
+2025-10-22 10:25:31,378 | src.models.trm_recursive | INFO | Decoding to grid (16, 17)
+2025-10-22 10:25:31,379 | src.models.trm_recursive | INFO | ✅ Task 50f325b5 solved
+2025-10-22 10:25:31,394 | src.models.trm_recursive | INFO | Encoding task da515329
+2025-10-22 10:25:42,618 | src.models.trm_recursive | INFO |   Initial x norm: 15.5114
+2025-10-22 10:25:42,619 | src.models.trm_recursive | INFO |   Projected x norm: 4.8970
+2025-10-22 10:25:42,619 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:42,619 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:42,750 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1310.3118
+2025-10-22 10:25:42,750 | src.models.trm_recursive | INFO | Decoding to grid (26, 26)
+2025-10-22 10:25:42,751 | src.models.trm_recursive | INFO | ✅ Task da515329 solved
+2025-10-22 10:25:42,767 | src.models.trm_recursive | INFO | Encoding task 60a26a3e
+2025-10-22 10:25:46,978 | src.models.trm_recursive | INFO |   Initial x norm: 19.5027
+2025-10-22 10:25:46,980 | src.models.trm_recursive | INFO |   Projected x norm: 6.0605
+2025-10-22 10:25:46,980 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:46,980 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:47,129 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1275.5475
+2025-10-22 10:25:47,129 | src.models.trm_recursive | INFO | Decoding to grid (9, 15)
+2025-10-22 10:25:47,131 | src.models.trm_recursive | INFO | ✅ Task 60a26a3e solved
+2025-10-22 10:25:47,147 | src.models.trm_recursive | INFO | Encoding task 14754a24
+2025-10-22 10:25:59,479 | src.models.trm_recursive | INFO |   Initial x norm: 19.1071
+2025-10-22 10:25:59,480 | src.models.trm_recursive | INFO |   Projected x norm: 6.0673
+2025-10-22 10:25:59,480 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:25:59,480 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:25:59,617 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1299.4060
+2025-10-22 10:25:59,617 | src.models.trm_recursive | INFO | Decoding to grid (19, 19)
+2025-10-22 10:25:59,618 | src.models.trm_recursive | INFO | ✅ Task 14754a24 solved
+2025-10-22 10:25:59,645 | src.models.trm_recursive | INFO | Encoding task 4ff4c9da
+2025-10-22 10:26:22,329 | src.models.trm_recursive | INFO |   Initial x norm: 18.6716
+2025-10-22 10:26:22,337 | src.models.trm_recursive | INFO |   Projected x norm: 5.8681
+2025-10-22 10:26:22,337 | src.models.trm_recursive | INFO |   Initialized y and z (both zero)
+2025-10-22 10:26:22,337 | src.models.trm_recursive | INFO | Starting 16 recursion steps with 6 sub-iterations per z update
+2025-10-22 10:26:22,492 | src.models.trm_recursive | INFO | Recursion complete. Final y norm: 1328.3176
+2025-10-22 10:26:22,492 | src.models.trm_recursive | INFO | Decoding to grid (27, 27)
+2025-10-22 10:26:22,495 | src.models.trm_recursive | INFO | ✅ Task 4ff4c9da solved
+2025-10-22 10:26:22,549 | src.models.trm_recursive | INFO | Encoding task f9d67f8b

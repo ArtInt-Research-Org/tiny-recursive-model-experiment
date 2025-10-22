@@ -8,6 +8,10 @@ from contextlib import nullcontext
 from PIL import Image
 import mlx.core as mx
 import numpy as np
+import logging
+
+
+logger = logging.getLogger(__name__)
 
 
 class QwenEmbedder:
@@ -29,17 +33,31 @@ class QwenEmbedder:
         self._load_model()
 
     def _load_model(self) -> None:
-        """Load Qwen model using mlx_lm which supports macOS Metal."""
+        """Load Qwen VLM model using MLX-VLM (preferred) or fallback to MLX-LM."""
+        # Try MLX-VLM first
+        try:
+            from mlx_vlm import load as load_vlm
+            logger.info(f"Loading {self.model_name} with MLX-VLM...")
+            self.model, self.processor = load_vlm(self.model_name)
+            self.backend = "vlm"
+            logger.info("✅ Model loaded successfully with MLX-VLM")
+            self.vision_encoder = getattr(self.model, 'vision_tower', None)
+            return
+        except Exception as vlm_err:
+            logger.warning(f"MLX-VLM load failed ({vlm_err}). Falling back to MLX-LM...")
+
+        # Fallback to MLX-LM
         try:
             import mlx_lm
-            print(f"Loading {self.model_name} with MLX-LM...")
-
-            # Load model and processor
+            logger.info(f"Loading {self.model_name} with MLX-LM...")
             self.model, self.processor = mlx_lm.load(self.model_name)
-            print(f"✅ Model loaded successfully with MLX-LM")
-
-        except Exception as e:
-            raise RuntimeError(f"Failed to load model with mlx_lm: {e}")
+            self.backend = "lm"
+            logger.info("✅ Model loaded successfully with MLX-LM")
+            self.vision_encoder = getattr(self.model, 'vision_tower', None)
+        except Exception as lm_err:
+            raise RuntimeError(
+                f"Failed to load model. MLX-VLM error: {vlm_err}; MLX-LM error: {lm_err}"
+            )
 
     def encode_images(self, images: List[Image.Image]) -> mx.array:
         """
@@ -55,34 +73,114 @@ class QwenEmbedder:
             raise ValueError("Empty image list")
 
         try:
-            # Process images through processor
-            inputs = self.processor(images=images, return_tensors="pt")
+            # Preprocess images; MLX-VLM currently supports only PyTorch tensors
+            return_type = "pt" if getattr(self, 'backend', None) == "vlm" else "np"
 
-            # Move inputs to MLX arrays
-            if isinstance(inputs, dict):
-                inputs_mx = {}
-                for k, v in inputs.items():
-                    if hasattr(v, 'numpy'):
-                        inputs_mx[k] = mx.array(v.numpy())
-                    else:
-                        inputs_mx[k] = mx.array(v)
+            if hasattr(self.processor, 'image_processor'):
+                processed = self.processor.image_processor(images=images, return_tensors=return_type)
+            elif hasattr(self.processor, 'process'):
+                processed = self.processor.process(images=images, return_tensors=return_type)
+            elif callable(getattr(self.processor, '__call__', None)):
+                processed = self.processor(images=images, return_tensors=return_type)
             else:
-                inputs_mx = mx.array(inputs)
+                raise RuntimeError("Processor does not support image preprocessing (no image_processor/process/callable)")
 
-            # Get embeddings from model
+            # Convert processed payload to a plain mapping
+            processed_map = {}
+            if isinstance(processed, dict) or hasattr(processed, 'items'):
+                try:
+                    processed_map = dict(processed)
+                except Exception:
+                    processed_map = {}
+                    for k in getattr(processed, 'keys', lambda: [])():
+                        try:
+                            processed_map[k] = processed[k]
+                        except Exception:
+                            pass
+            else:
+                # Extract known attributes from BatchFeature-like objects
+                for k in ('pixel_values', 'grid_thw', 'image_grid_thw'):
+                    if hasattr(processed, k):
+                        processed_map[k] = getattr(processed, k)
+
+            # Build MLX-ready inputs
+            def to_mx(val):
+                try:
+                    import torch  # type: ignore
+                    if isinstance(val, torch.Tensor):
+                        return mx.array(val.detach().cpu().numpy())
+                except Exception:
+                    pass
+                try:
+                    return mx.array(val)
+                except Exception:
+                    return val
+
+            inputs_mx = {}
+            if 'pixel_values' in processed_map:
+                inputs_mx['pixel_values'] = to_mx(processed_map['pixel_values'])
+            else:
+                raise RuntimeError("Image preprocessing failed: no pixel_values returned")
+
+            # grid_thw may be named differently; normalize to 'grid_thw'
+            if 'grid_thw' in processed_map:
+                inputs_mx['grid_thw'] = to_mx(processed_map['grid_thw'])
+            elif 'image_grid_thw' in processed_map:
+                inputs_mx['grid_thw'] = to_mx(processed_map['image_grid_thw'])
+
+            logger.debug(f"inputs keys: {list(inputs_mx.keys())}")
+            if hasattr(inputs_mx['pixel_values'], 'shape'):
+                logger.debug(f"pixel_values shape: {inputs_mx['pixel_values'].shape}")
+
+            # Get embeddings from the vision encoder or model
             with mx.no_grad() if hasattr(mx, 'no_grad') else nullcontext():
-                # Get hidden states from model
-                outputs = self.model(**inputs_mx if isinstance(inputs_mx, dict) else {'input_ids': inputs_mx})
+                vision_embeds = None
+                if getattr(self, 'vision_encoder', None) is not None:
+                    # Prefer keyword invocation
+                    try:
+                        vision_embeds = self.vision_encoder(**inputs_mx)
+                    except Exception:
+                        # Try positional fallback
+                        try:
+                            vision_embeds = self.vision_encoder(
+                                inputs_mx.get('pixel_values'),
+                                inputs_mx.get('grid_thw')
+                            )
+                        except Exception:
+                            vision_embeds = None
+                if vision_embeds is None:
+                    # Try full model forward with inputs dict
+                    try:
+                        vision_embeds = self.model(**inputs_mx)
+                    except Exception:
+                        if hasattr(self.model, 'vision_tower'):
+                            try:
+                                vision_embeds = self.model.vision_tower(**inputs_mx)
+                            except Exception:
+                                vision_embeds = self.model.vision_tower(
+                                    inputs_mx.get('pixel_values'),
+                                    inputs_mx.get('grid_thw')
+                                )
+                        else:
+                            raise
 
-                # Extract embeddings (typically last hidden state)
-                if hasattr(outputs, 'last_hidden_state'):
-                    embeddings = outputs.last_hidden_state
-                elif isinstance(outputs, tuple):
-                    embeddings = outputs[0]
-                else:
-                    embeddings = outputs
+            # Normalize outputs to an array
+            if isinstance(vision_embeds, tuple):
+                vision_embeds = vision_embeds[0]
+            elif isinstance(vision_embeds, dict):
+                if 'last_hidden_state' in vision_embeds:
+                    vision_embeds = vision_embeds['last_hidden_state']
+                elif 'image_features' in vision_embeds:
+                    vision_embeds = vision_embeds['image_features']
 
-            return embeddings
+            # Pool sequence dimension if present → [batch, dim]
+            if hasattr(vision_embeds, 'shape') and len(vision_embeds.shape) == 3:
+                pooled = mx.mean(vision_embeds, axis=1)
+            else:
+                pooled = vision_embeds
+
+            logger.debug(f"embeddings shape (post-pool): {pooled.shape}")
+            return pooled
 
         except Exception as e:
             raise RuntimeError(f"Failed to encode images: {e}")

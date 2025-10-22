@@ -38,12 +38,19 @@ def setup_models(use_mock: bool = True):
     if use_mock:
         from src.models.mock_embedder import MockEmbedder
         embedder = MockEmbedder(embedding_dim=2048)
+        input_dim = 2048
         logger.info("Using MockEmbedder for testing")
     else:
         from src.models.qwen_embedder import QwenEmbedder
         embedder = QwenEmbedder()
+        # Detect actual embedding dimension from embedder (e.g., 2048 or 2560)
+        try:
+            input_dim = int(embedder.get_embedding_dim())
+        except Exception:
+            input_dim = 2048
+        logger.info(f"Detected embedder dimension: {input_dim}")
 
-    projector = DimensionProjector(input_dim=2048, output_dim=768)
+    projector = DimensionProjector(input_dim=input_dim, output_dim=768)
     refiner = SimpleTransformerRefiner(dim=768, num_layers=2)
     decoder = FixedSizeDecoder(embedding_dim=768)
 
@@ -211,8 +218,8 @@ def evaluate_method(
                 'error': str(e)
             })
 
-        # Clear cache after each task
-        mx.metal.clear_cache()
+        # Clear cache after each task (MLX >= 0.20)
+        mx.clear_cache()
 
     results['num_tasks'] = len(tasks)
     results['accuracy'] = results['correct'] / len(tasks) * 100 if tasks else 0
